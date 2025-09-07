@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* == VARIABLES == */
+:root {
+    --bordeaux: #8A1538;
+    --rose-poudre: #E6B0C6;
+    --rose-poudre-clair: #f9f2f5; 
+    --emeraude: #2F4F4F;
+    --blanc: #F8F8F8;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--emeraude);
+    background-color: var(--blanc);
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Raleway', sans-serif;
+    color: var(--bordeaux);
+}
+
+/* == header == */
+
+.header {
+    background-color: var(--blanc);
+}
+.logo-slogan {
+    text-decoration: none;
+}
+.logo {
+    display: block;
+    font-family: 'Raleway', sans-serif;
+    color: var(--bordeaux);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.logo2 {
+    color: var(--blanc);
+}
+.slogan {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--rose-poudre);
+    font-weight: 800;
+}
+
+/* BARRE DE NAVIGATION */
+.header .nav-link {
+    color: var(--rose-poudre);
+    font-weight: bold;
+    transition: color 0.5s ease;
+}
+.header .navbar-nav .nav-link:focus,
+.header .navbar-nav .nav-link:hover, .header .navbar-nav .nav-link:active, 
+.header .navbar-nav .nav-link[aria-current="page"] {
+    color: var(--bordeaux);
+}
+[aria-current="page"] {
+    border-bottom: solid 2px var(--bordeaux);
+    font-size: 1,3rem;
+}
+/* STLYLE LE MENU DEROULANT */
+.dropdown-menu {
+    /*On remplace le fond blanc par défaut par notre "blanc cassé"*/
+    background-color: var(--blanc);
+}
+.dropdown-item {
+    /* On remplace le noir par défaut de "dropdown-item":chaque lien (<a>) 
+    à l'intérieur du menu par notre rose*/
+    color: var(--rose-poudre);
+    font-weight: bold;
+    transition: color 0.5s ease;
+}
+.dropdown-item:focus,
+.dropdown-item:hover, .dropdown-item:active {
+    /* On remplace le fond bleu de Bootstrap par notre blanc */
+    background-color: var(--blanc);
+    color: var(--bordeaux);
+}
+
+
+/* == BOUTONS == */
+.bouton {
+    color: var(--blanc);
+    border: solid 3px var(--blanc); 
+}
+.bouton-inverse {
+    color: var(--bordeaux);
+    border: solid 2px var(--bordeaux);
+}
+.bouton:hover, .bouton:active { 
+    background-color: var(--rose-poudre); 
+    border-color: var(--rose-poudre); 
+}
+
+
+/* ==  PAGE ACCUEIL == */
+
+/*  SECTION HERO
+
+  sur mobile  (Mobile First) : C'est l'image qui sera chargée 
+  sur les téléphones et les tablettes.*/
+.section-hero {
+    position: relative;
+    padding-top: 70px; 
+    min-height: 90vh;
+    background-image: url('../images/bg_mobile.webp'); 
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+/* sur grands ecrans ( ecran d au moins 970px de largueur) */
+@media (min-width: 970px) {
+    .section-hero {
+        /* l'image bg change*/
+        background-image: url('../images/bg_dekstop.jpg');
+    }
+}
+
+.section-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(230, 176, 198, 0.15);
+    z-index: 2;
+}
+.contenu-hero {
+    position: relative;
+    z-index: 3;
+}
+
+
+/* == BARRE ICONES */
+.icones-bar { 
+    background-color: var(--rose-poudre); 
+}
+
+/* == section explorer nos univers == */
+.nos-univers-card { 
+    position: relative; 
+    overflow: hidden; 
+    transition: transform 0.3s ease; 
+}
+.nos-univers-card:hover { 
+    transform: scale(1.03); 
+}
+.img-card {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.nos-univers-card-titre { 
+    position: absolute; 
+    bottom: 20px; 
+    left: 20px; 
+    z-index: 2; 
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); 
+}
+
+/* == PAGE PRODUITS == */
+
+/* pour que leurs du scroll du naviagateur il puissent nous ramenez
+exactement au niveau des titre des cathegories à cause du sticky-top
+de notre header */
+#strings-caleçons,
+#soutiens,
+#nuisettes,
+#accessoires {
+    scroll-margin-top: 90px;
+    scroll-margin-bottom: 90px;
+}
+.prix {
+    font-weight: 700; /* Gras */
+    font-size: 1.1rem; /* Un peu plus grand */
+}
+
+/* ==  PAGE CONTACTS == */
+.titres-contacts {
+    border-bottom: solid 2px var(--bordeaux)
+}
+/* formulaire */
+.form-control:focus {
+    border-color: var(--rose-poudre);
+    box-shadow: none;
+}
+
+/* == PAGE À PROPOS == */
+
+.hero-a-propos {
+    position: relative;
+    padding: 6rem 0; /* Ajoute un grand padding vertical */
+    background-image: url('../images/la_boutique.webp'); /* Mettez une belle image d'ambiance ici */
+    background-size: cover;
+    background-position: center;
+    color: var(--blanc);
+    z-index: 1;
+}
+
+.hero-a-propos::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Overlay sombre pour la lisibilité */
+    z-index: -1;
+}
+
+/* section fondatrice */
+
+.container-img-fondactrice {
+    display: flex;
+    align-items: center;
+    margin: 2rem 0; /* Ajoute de l'espace vertical */
+}
+.container-img-fondactrice::before,
+.container-img-fondactrice::after {
+    content: ''; /* Obligatoire pour que les pseudo-éléments s'affichent */
+    flex-grow: 1;
+    height: 2px; /* L'épaisseur de la ligne */
+    background-color: var(--rose-poudre); /* La couleur de la ligne */
+}
+.img-fondatrice {
+    max-width: 200px; /* Taille maximale de l'image */
+    margin: 0 1.5rem; /* Espace entre l'image et les lignes decoratrice */
+    border: 5px solid var(--blanc-casse);
+}
+/*
+icones promesses
+*/
+.value-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--rose-poudre);
+}
+
+
+/* == FOOTER == */
+.pieds-de-page {
+    background-color: var(--emeraude);
+    color: var(--blanc);
+}
+.titre-footer {
+    color: var(--rose-poudre);
+    font-weight: 800;
+}
+.pieds-de-page a {
+    color: var(--blanc);
+    transition: color 0.5s ease;
+}
+.pieds-de-page a:hover, .pieds-de-page a:active {
+    color: var(--rose-poudre);
+}
+
+/* === PAGES NOTRE POLITIQUE === */
+
+.titre-des-politique {
+    border-bottom: 2px solid var(--rose-poudre);
+    padding-bottom: 0.75rem; /* Espace entre le titre et la bordure */
+}
+.zone-importante {
+    background-color: var(--rose-poudre-clair);
+    border-left: 4px solid var(--bordeaux-profond);
+    padding: 1rem 1.5rem;
+    margin-top: 1.5rem;
+    border-radius: 0.25rem;
+}
