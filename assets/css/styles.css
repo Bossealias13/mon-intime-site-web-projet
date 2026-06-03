@@ -401,6 +401,11 @@ img {
 .titre-footer { color: var(--blanc-pur); font-weight: 800; margin-bottom: 1.5rem; }
 .pieds-de-page a { color: var(--blanc); text-decoration: none; transition: color 0.3s; }
 .pieds-de-page a:hover { color: var(--rose-poudre); }
+/* Hover spécifique pour certains liens du footer : vert de la palette */
+.pieds-de-page a.footer-contact:hover,
+.pieds-de-page a.footer-policy:hover {
+    color: var(--emeraude);
+}
 
 .footer-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-bottom: 2rem; }
 .social-links { display: flex; gap: 1rem; }
