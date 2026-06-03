@@ -1,189 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notre politique - Mon Intime magasin Lingerie & Accessoires Chics</title>
-    <meta name="description" content="Découvrez notre politique de retour et de remboursement. Mon Intime s'engage à vous offrir une expérience d'achat transparente avec des conditions claires pour les échanges et remboursements.">
-
-    <link rel="shortcut icon" href="../assets/images/MON INTIME2.png" type="image/png">
-    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../assets/css_fontawesome/all.min.css">
+    <title>Politique de Retour - Mon Intime</title>
+    <meta name="description" content="Consultez la politique de retour et de remboursement de la boutique de lingerie Mon Intime.">
+    <meta name="keywords" content="Mon Intime, politique de retour, remboursement, lingerie, boutique de lingerie, Abidjan">
+    <meta name="author" content="Mon Intime">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Raleway:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Externe -->
     <link rel="stylesheet" href="../assets/css/styles.css">
-
+    
+    <!-- JS Externe -->
+    <script src="../assets/js/app.js" defer></script>
 </head>
-
 <body>
-    <header class="header sticky-top">
-        <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
-            <div class="container">
 
-                <a href="../index.html" class="logo-slogan text-center">
-                    <span class="logo">Mon Intime</span>
-                    <span class="slogan">La lingerie qui épouse vos secrets</span>
-                </a>
+    <!-- ================= PRELOADER ================= -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <span class="loader-text">Mon Intime</span>
+        </div>
+    </div>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo-link">
+                <span class="logo">Mon Intime</span>
+                <span class="sr-only">La lingerie qui épouse vos secrets</span>
+            </a>
 
-                <div class="collapse navbar-collapse" id="navbarNav">
+            <button class="hamburger-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+                <img src="../assets/icons/menu.svg" alt="Menu" width="30" height="30" class="icon-burger">
+            </button>
 
-                    <ul class="navbar-nav ms-auto">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="../index.html">Accueil</a>
-                        </li>
-
-
-                        <li class="nav-item dropdown">
-
-                            <a class="nav-link dropdown-toggle" href="#"
-                                data-bs-toggle="dropdown">Produits</a>
-
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="nos-produits.html#strings-caleçons">Caleçons</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="nos-produits.html#soutiens">Soutiens</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-
-                                <li><a class="dropdown-item" href="nos-produits.html#nuisettes">Nuisettes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="nos-produits.html#accessoires">Accessoires</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a class="nav-link" href="a-propos.html">À Propos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contactez-nous.html">Contacts</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                    
+                    <li class="has-dropdown">
+                        <a href="nos-produits.html" class="nav-link dropdown-trigger">Produits ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="nos-produits.html#strings-calecons">Caleçons</a></li>
+                            <li><a href="nos-produits.html#soutiens">Soutiens</a></li>
+                            <li><a href="nos-produits.html#nuisettes">Nuisettes</a></li>
+                            <li><a href="nos-produits.html#accessoires">Accessoires</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="a-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="contactez-nous.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
+    <!-- ================= MAIN ================= -->
     <main>
-
-        <!-- DEBUT POLITIQUE DE REMBOURSEMENT ET DE RETOUR -->
-        <div class="container py-5">
-
-            <div class="text-center mb-5">
-                <h1 class="display-5">Politique de Retour et de Remboursement</h1>
-                <p class="lead">Votre satisfaction est notre priorité. Voici nos conditions.</p>
+        
+        <!-- EN-TÊTE DE PAGE -->
+        <section class="page-header section-padding text-center">
+            <div class="container">
+                <h1 class="page-title">Politique de Retour & Remboursement</h1>
+                <p class="page-desc">
+                    Votre satisfaction est notre priorité. Prenez connaissance de nos conditions de retour.
+                </p>
             </div>
+        </section>
 
-            <!-- POLITIQUE DE RETOUR -->
-            <section class="mb-5">
-                <h2 class="titre-des-politique mb-4">Politique de Retour (Échange)</h2>
-
-                <p>
-                    Un article ne vous convient pas en termes de taille ou de couleur ? Vous avez la possibilité de
-                    l'échanger. Nous veillons méticuleusement à la qualité et au bon état de nos articles avant chaque
-                    envoi.
-                </p>
-
-                <div class="zone-importante">
-                    <h5 class="mb-3">Conditions pour un échange :</h5>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-clock me-3 mt-1"></i>
-                        <span>Vous devez nous signaler votre souhait d'échange dans un délai de **12 heures** suivant la
-                            réception de votre commande.</span>
+        <!-- SECTION CONTENU POLITIQUE -->
+        <section class="policy-section section-padding">
+            <div class="container policy-content">
+                
+                <div class="policy-block">
+                    <h2>1. Conditions générales de retour</h2>
+                    <p>
+                        Chez Mon Intime, nous espérons que chaque pièce que vous achetez vous donnera entière satisfaction. Toutefois, si un article ne vous convient pas (problème de taille lors de l'essayage sur vos propres sous-vêtements), vous disposez d'un délai de <strong>3 jours</strong> après la réception de votre commande pour demander un échange.
                     </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-box-open me-3 mt-1"></i>
-                        <span>L'article retourné doit être en **parfait état**, non porté, non lavé, et avec toutes ses
-                            étiquettes d'origine.</span>
-                    </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-truck me-3 mt-1"></i>
-                        <span>Les frais de la nouvelle livraison pour l'échange sont **à la charge du client** et
-                            varient en fonction du lieu.</span>
+                    <p>
+                        Pour être admissible à un retour, votre article doit être inutilisé, dans le même état que vous l'avez reçu, et dans son emballage d'origine avec toutes les étiquettes attachées.
                     </p>
                 </div>
-            </section>
 
-            <!--  POLITIQUE DE REMBOURSEMENT  -->
-            <section>
-                <h2 class="titre-des-politique mb-4">Politique de Remboursement</h2>
-                <p>
-                    Nous sommes fiers de la qualité supérieure et du confort exceptionnel de nos articles, et à ce jour,
-                    nous n'avons jamais eu de demande de remboursement pour défaut de qualité.
-                </p>
-                <p>
-                    Cependant, si un défaut nous avait échappé et que vous n'étiez pas satisfaite, un remboursement est
-                    possible sous certaines conditions.
-                </p>
-
-                <div class="zone-importante">
-                    <h5 class="mb-3">Conditions pour un remboursement :</h5>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-clock me-3 mt-1"></i>
-                        <span>La demande de remboursement pour défaut de qualité doit être faite dans un délai de **12
-                            heures** suivant la livraison ou la récupération en magasin.</span>
+                <div class="policy-block">
+                    <h2>2. Articles non retournables</h2>
+                    <p>
+                        Pour des raisons évidentes d'hygiène, certains types de produits ne peuvent pas être retournés ni échangés. Cela inclut :
                     </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-box-open me-3 mt-1"></i>
-                        <span>L'article doit être retourné en **parfait état**, tel qu'il vous a été livré.</span>
-                    </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-store me-3 mt-1"></i>
-                        <span>Pour être remboursé, le client doit **passer en magasin** pour déposer l'article et
-                            recevoir son remboursement.</span>
+                    <ul class="policy-list">
+                        <li>Les culottes, strings, tangas et caleçons.</li>
+                        <li>Les bodys et gaines intimes.</li>
+                        <li>Les articles soldés ou en promotion (sauf défaut de fabrication).</li>
+                    </ul>
+                    <p>
+                        <em>Nous vous conseillons de toujours essayer nos soutiens-gorge et nuisettes par-dessus vos propres sous-vêtements.</em>
                     </p>
                 </div>
-            </section>
 
-        </div>
+                <div class="policy-block">
+                    <h2>3. Procédure d'échange ou de remboursement</h2>
+                    <p>
+                        Si l'article est éligible à un retour, veuillez nous contacter directement via notre numéro WhatsApp (<a href="https://wa.me/2250778544813" target="_blank" style="color: var(--bordeaux); text-decoration: underline;">+225 07 78 54 48 13</a>) avec :
+                    </p>
+                    <ul class="policy-list">
+                        <li>Votre nom complet.</li>
+                        <li>La photo de l'article reçu.</li>
+                        <li>Le motif du retour.</li>
+                    </ul>
+                    <p>
+                        Une fois votre demande approuvée, nous vous indiquerons la démarche à suivre pour nous retourner l'article à Abidjan.
+                    </p>
+                </div>
+
+                <div class="policy-block">
+                    <h2>4. Frais de livraison</h2>
+                    <p>
+                        Les frais d'expédition pour le retour de votre article sont à votre charge, sauf si le retour est dû à une erreur de notre part (article défectueux ou erreur de modèle). Les frais de livraison initiaux ne sont pas remboursables.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
     </main>
 
-    <!-- FOOTER -->
-    <footer class="pieds-de-page  py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Nous suivre</h5>
-                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank" class=" me-3"><i class="fab fa-facebook-f fa-2x"></i></a>
-                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank" class=" me-3"><i class="fab fa-instagram fa-2x"></i></a>
-                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank"><i class="fab fa-tiktok fa-2x"></i></a>
+    <!-- ================= FOOTER ================= -->
+    <footer class="pieds-de-page">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3 class="titre-footer">Nous suivre</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank" aria-label="Facebook">
+                        <img src="../assets/icons/facebook.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank" aria-label="Instagram">
+                        <img src="../assets/icons/instagram.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank" aria-label="TikTok">
+                        <img src="../assets/icons/tiktok.svg" alt="" width="30" height="30">
+                    </a>
                 </div>
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Service client</h5>
-                    <ul class="list-unstyled sections-footer">
-                        <li><a href="contactez-nous.html" class="">Contactez nous</a></li>
-                        <li><a href="notre-politique.html" class="">Politique de retour et remboursement</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4 mb-4 sections-footer">
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-location-dot me-2 mt-1"></i>
-                         Abidjan, Côte d'Ivoire
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="titre-footer">Service client</h3>
+                <ul class="footer-links">
+                    <li><a href="contactez-nous.html">Contactez nous</a></li>
+                    <li><a href="#" class="active">Politique de retour et remboursement</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="titre-footer">Contact</h3>
+                <div class="contact-info">
+                    <p>
+                        <img src="../assets/icons/localisation.svg" alt="" width="20" height="20">
+                        <span>Abidjan, Côte d'Ivoire</span>
                     </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fab fa-whatsapp me-2 mt-1"></i> 
-                        <a href="https://wa.me/+2250778544813" target="_blank">+225 0778 544813</a>
+                    <p>
+                        <img src="../assets/icons/whatsapp.svg" alt="" width="20" height="20">
+                        <a href="https://wa.me/2250778544813" target="_blank">+225 0778 544813</a>
                     </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-envelope me-2 mt-1"></i> 
-                        <a href="mailto:bossechrist69@gmail.com">contactmonintime@gmail.com</a>
+                    <p>
+                        <img src="../assets/icons/email.svg" alt="" width="20" height="20">
+                        <a href="mailto:contactmonintime@gmail.com">contactmonintime@gmail.com</a>
                     </p>
                 </div>
             </div>
-            <hr class="text-white-50">
-            <div class="row">
-                <div class="col text-center">
-                    <p class="small">&copy; 2025 Mon Intime. Tous droits réservés.</p>
-                </div>
-            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mon Intime. Tous droits réservés.</p>
         </div>
     </footer>
 
-    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-
 </body>
-
 </html>

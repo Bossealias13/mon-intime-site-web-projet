@@ -4,330 +4,279 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Intime - magasin Lingerie & Accessoires Chics</title>
+    <title>Mon Intime - Magasin Lingerie & Accessoires Chics</title>
     <meta name="description"
         content="Découvrez Mon Intime : lingerie, sous-vêtements et accessoires chics. Des collections uniques alliant confort et élégance pour sublimer la confiance de chaque femme.">
-    <meta name="keywords"
-        content="lingerie a abidjan, sous-vêtements, soutien-gorge, caleçon, nuisette, accessoires intimes, lingerie élégante, lingerie de luxe, boutique lingerie, vêtements intimes">
+
+    <meta name="keywords" content="Mon Intime, lingerie, sous-vêtements, accessoires, chic, confort, élégance, confiance en soi, boutique de lingerie, Abidjan">
+    <meta name="author" content="Mon Intime">
     <meta name="robots" content="index, follow">
+        
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Raleway:wght@400;700;800&display=swap"
+        rel="stylesheet">
 
-    <meta property="og:title" content="Mon Intime - Lingerie & Accessoires Chics">
-    <meta property="og:description"
-        content="Découvrez Mon Intime : lingerie, sous-vêtements et accessoires chics. Des collections uniques alliant confort et élégance pour sublimer la confiance de chaque femme.">
-    <meta property="og:image" content="https://www.monintime.com/assets/images/og-image.jpg">
-    <meta property="og:url" content="https://www.monintime.com">
-    <meta property="og:type" content="website">
+    <!-- CSS Externe -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
 
-    <link rel="shortcut icon" href="./assets/images/MON INTIME2.png" type="image/png">
-    <link rel="stylesheet" href="./assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./assets/css_fontawesome/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- JS Externe -->
+    <script src="./assets/js/app.js" defer></script>
 </head>
+
 
 <body>
 
-    <!-- DEBUT HEADER  -->
-    <header class="header sticky-top">
-        <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
-            <div class="container">
+    <!-- ================= PRELOADER ================= -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <span class="loader-text">Mon Intime</span>
+        </div>
+    </div>
 
-                <a href="index.html" class="logo-slogan text-center">
-                    <span class="logo">Mon Intime</span>
-                    <span class="slogan">La lingerie qui épouse vos secrets</span>
-                </a>
+    <!-- ================= MODALE MARKETING ================= -->
+    <!-- Modale Newsletter -->
+    <dialog id="promo-modal" class="modal" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Fermer la fenêtre">
+                <img src="./assets/icons/fermer.svg" alt="Fermer" width="24" height="24">
+            </button>
+            <h2 id="modal-title">Sublimez votre intimité ✨</h2>
+            <p>Recevez <strong>10% de réduction</strong> sur votre première commande !</p>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+            <form id="newsletter-form">
+                <!-- required : bloque l'envoi si vide -->
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" required>
 
-                <div class="collapse navbar-collapse" id="navbarNav">
+                <button type="submit" class="btn btn-primary">Je m'inscris</button>
+            </form>
+        </div>
+    </dialog>
 
-                    <ul class="navbar-nav ms-auto">
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <span class="logo">Mon Intime</span>
+                <span class="sr-only">La lingerie qui épouse vos secrets</span>
+            </a>
 
-                        <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="index.html">Accueil</a>
-                        </li>
+            <button class="hamburger-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+                <img src="./assets/icons/menu.svg" alt="" width="30" height="30" class="icon-burger">
+            </button>
 
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
 
-                        <li class="nav-item dropdown">
+                    <!-- Le menu Produits -->
+                    <li class="has-dropdown">
+                        <a href="#" class="nav-link dropdown-trigger">Produits ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="./pages/nos-produits.html#strings-caleçons">Caleçons</a></li>
+                            <li><a href="./pages/nos-produits.html#soutiens">Soutiens</a></li>
+                            <li><a href="./pages/nos-produits.html#nuisettes">Nuisettes</a></li>
+                            <li><a href="./pages/nos-produits.html#accessoires">Accessoires</a></li>
+                        </ul>
+                    </li>
 
-                            <a class="nav-link dropdown-toggle" href="#"
-                                data-bs-toggle="dropdown">Produits</a>
-
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="./pages/nos-produits.html#strings-caleçons">Caleçons</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="./pages/nos-produits.html#soutiens">Soutiens</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-
-                                <li><a class="dropdown-item" href="./pages/nos-produits.html#nuisettes">Nuisettes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="./pages/nos-produits.html#accessoires">Accessoires</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a class="nav-link" href="./pages/a-propos.html">À Propos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="./pages/contactez-nous.html">Contacts</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+                    <li><a href="./pages/a-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="./pages/contactez-nous.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
+    <!-- ================= MAIN ================= -->
     <main>
 
-        <!-- SECTION HERO -->
-        <section class="section-hero d-flex align-items-center text-center text-white">
+        <!-- HERO SECTION -->
+        <section class="section-hero">
             <div class="container contenu-hero">
-
-                <h1 class="display-4">La lingerie qui épouse vos secrets.</h1>
-
-                <p class="lead my-4">
+                <h1 class="hero-titre">La lingerie qui épouse vos secrets.</h1>
+                <p class="hero-texte">
                     Explorez nos collections où chaque pièce est une promesse de confort,
                     d'élégance et de confiance.
                 </p>
-
-                <a href="./pages/nos-produits.html" class="btn bouton btn-lg">
+                <a href="./pages/nos-produits.html" class="btn btn-primary btn-large">
                     Découvrir la Collection
                 </a>
             </div>
         </section>
 
-        <!-- BARRE D ICONES -->
-        <section class="icones-bar py-3">
-            <div class="container">
-                <div class="row text-center">
-
-                    <div class="col-md-4">
-                        <i class="fas fa-truck fa me-2"></i> Livraison Discrète Offerte
-                    </div>
-
-                    <div class="col-md-4">
-                        <i class="fas fa-box-open fa me-2"></i> Satisfaite ou Remboursée
-                    </div>
-
-                    <div class="col-md-4">
-                        <i class="fas fa-lock fa me-2"></i> Paiement 100% Sécurisé
-                    </div>
+        <!-- RASSURANCE (BARRE D'ICÔNES) -->
+        <section class="icones-bar">
+            <div class="container icones-grid">
+                <div class="icone-item">
+                    <img src="./assets/icons/camion.svg" alt="" width="24" height="24" class="icon-rassurance">
+                    <span>Livraison Discrète Offerte</span>
+                </div>
+                <div class="icone-item">
+                    <img src="./assets/icons/handshake.svg" alt="" width="24" height="24" class="icon-rassurance">
+                    <span>Satisfaite ou Remboursée</span>
+                </div>
+                <div class="icone-item">
+                    <img src="./assets/icons/cadenas.svg" alt="" width="24" height="24" class="icon-rassurance">
+                    <span>Paiement 100% Sécurisé</span>
                 </div>
             </div>
         </section>
 
         <!-- NOS UNIVERS -->
-        <section class="categories-section py-5">
-
+        <section class="categories-section section-padding">
             <div class="container">
-
-                <!-- TITRE -->
-                <div class="text-center mb-5">
+                <div class="section-header text-center">
                     <h2>Explorez nos Univers</h2>
                 </div>
 
-                <!-- DEBUT CARTES-IMAGES -->
-                <div class="row g-4">
-
+                <div class="categories-grid">
                     <!-- soutiens-gorge -->
-                    <div class="col-md-6">
-                        <div class="nos-univers-card rounded shadow-sm">
-                            <img src="./assets/images/soutient_gorge/cathegorie_soutiens_gorge.webp"
-                                class="img-fluid img-card" alt="top modèle portant magnifique soutiens-gorge Noire">
-                            <h3 class="nos-univers-card-titre h3 text-white">Soutiens-gorge</h3>
-                        </div>
+                    <div class="nos-univers-card">
+                        <img src="./assets/images/soutient_gorge/cathegorie_soutiens_gorge.webp"
+                            alt="top modèle portant magnifique soutiens-gorge Noire">
+                        <h3 class="nos-univers-card-titre">Soutiens-gorge</h3>
                     </div>
 
                     <!-- caleçons -->
-                    <div class="col-md-6">
-                        <div class="nos-univers-card rounded shadow-sm">
-                            <img src="./assets/images/strings/cathegorie_caleçon.webp" class="img-fluid img-card"
-                                alt="culotte noire confortable avec une bordure en dentelle scintillante">
-                            <h3 class="nos-univers-card-titre h3 text-white">Caleçons</h3>
-                        </div>
+                    <div class="nos-univers-card">
+                        <img src="./assets/images/strings/cathegorie_caleçon.webp"
+                            alt="culotte noire confortable avec une bordure en dentelle scintillante">
+                        <h3 class="nos-univers-card-titre">Caleçons</h3>
                     </div>
 
                     <!-- nuisettes-->
-                    <div class="col-md-6">
-                        <div class="nos-univers-card rounded shadow-sm">
-                            <img src="./assets/images/nuissette/cathegorie_nuisettes.webp" class="img-fluid img-card"
-                                alt=" top modèle en nuisette sexy rose transparente">
-                            <h3 class="nos-univers-card-titre h3 text-white">Nuisettes</h3>
-                        </div>
+                    <div class="nos-univers-card">
+                        <img src="./assets/images/nuissette/cathegorie_nuisettes.webp"
+                            alt="top modèle en nuisette sexy rose transparente">
+                        <h3 class="nos-univers-card-titre">Nuisettes</h3>
                     </div>
 
                     <!-- accessoires -->
-                    <div class="col-md-6">
-                        <div class="nos-univers-card rounded shadow-sm">
-                            <img src="./assets/images/accessoires/lunettes/cathegorie_accessoires.jpg"
-                                class="img-fluid img-card" alt="jeune femme en lunette noire stylé ">
-                            <h3 class="nos-univers-card-titre h3 text-white">Accessoires</h3>
-                        </div>
+                    <div class="nos-univers-card">
+                        <img src="./assets/images/accessoires/lunettes/cathegorie_accessoires.jpg"
+                            alt="jeune femme en lunette noire stylé">
+                        <h3 class="nos-univers-card-titre">Accessoires</h3>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- PRESENTATION DU MAGASIIN SECTION ( bien plus que de la lingerie ) -->
-        <section class="py-5 bg-light">
-            <div class="container">
-                <div class="row align-items-center">
-
-                    <div class="col-md-6">
-                        <img src="./assets/images/la_boutique.webp" class="img-fluid rounded shadow" alt="Ambiance douce et soyeuse de la marque Mon Intime">
-                    </div>
-
-                    <div class="col-md-6">
-                        <h2>Bien plus que de la lingerie.</h2>
-                        <p class="lead">
-                            Chez Mon Intime, nous croyons que la confiance en soi est le plus beau des secrets. C'est
-                            pourquoi nous créons plus que des sous-vêtements : nous imaginons des pièces d'exception
-                            dans des matières nobles, conçues pour épouser vos formes, célébrer votre corps et vous
-                            accompagner avec douceur à chaque instant de votre vie.
-                        </p>
-                        <a href="./pages/a-propos.html" class="btn bouton bouton-inverse">
-                            Découvrir notre histoire
-                        </a>
-                    </div>
-
+        <!-- PRÉSENTATION DE LA BOUTIQUE -->
+        <section class="presentation-section section-padding">
+            <div class="container presentation-grid">
+                <div class="presentation-image">
+                    <img src="./assets/images/la_boutique.webp" alt="Ambiance douce et soyeuse de la marque Mon Intime">
+                </div>
+                <div class="presentation-texte">
+                    <h2>Bien plus que de la lingerie.</h2>
+                    <p>
+                        Chez Mon Intime, nous croyons que la confiance en soi est le plus beau des secrets. C'est
+                        pourquoi nous créons plus que des sous-vêtements : nous imaginons des pièces d'exception
+                        dans des matières nobles, conçues pour épouser vos formes, célébrer votre corps et vous
+                        accompagner avec douceur à chaque instant de votre vie.
+                    </p>
+                    <a href="./pages/a-propos.html" class="btn btn-secondary mt-2">
+                        Découvrir notre histoire
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- TEMOIGNAGES -->
-        <section class="section-temoignage py-5">
+        <!-- TÉMOIGNAGES -->
+        <section class="temoignages-section section-padding">
             <div class="container">
-                <div class="text-center mb-5">
+                <div class="section-header text-center">
                     <h2>Quelques mots de nos clientes</h2>
                 </div>
 
-                <div class="row">
-
-                    <!-- mots  Aïssata K -->
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <figure class="text-center">
-                                    <blockquote class="blockquote">
-                                        <p class="mb-0">
-                                            <em>"La qualité est incroyable. On sent que les matières sont choisies avec soin. La livraison a été rapide et discrète."</em>
-                                        </p>
-                                    </blockquote>
-                                    <figcaption class="blockquote-footer">
-                                        Aïssata K.
-                                    </figcaption>
-                                </figure>
-                                <div class="text-warning mt-auto text-center">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                </div>
-                            </div>
-                        </div>
+                <div class="temoignages-grid">
+                    <div class="temoignage-card">
+                        <blockquote>
+                            "La qualité est incroyable. On sent que les matières sont choisies avec soin. La livraison a
+                            été rapide et discrète."
+                        </blockquote>
+                        <cite>Aïssata K.</cite>
+                        <div class="stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
                     </div>
 
-                    <!-- mots Marie-paule B -->
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <figure class="text-center">
-                                    <blockquote class="blockquote">
-                                        <p class="mb-0">
-                                            <em>"Enfin une marque qui pense à toutes les morphologies. Ma parue est sublime et me va parfaitement. Je recommande !"</em>
-                                        </p>
-                                    </blockquote>
-                                    <figcaption class="blockquote-footer">
-                                        Marie-paule B.
-                                    </figcaption>
-                                </figure>
-                                <div class="text-warning mt-auto text-center">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="temoignage-card">
+                        <blockquote>
+                            "Enfin une marque qui pense à toutes les morphologies. Ma parue est sublime et me va
+                            parfaitement. Je recommande !"
+                        </blockquote>
+                        <cite>Marie-paule B.</cite>
+                        <div class="stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
                     </div>
 
-                    <!-- mots Céline D -->
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100">
-                            <div class="card-body d-flex flex-column">
-                                <figure class="text-center">
-                                    <blockquote class="blockquote">
-                                        <p class="mb-0">
-                                            <em>"Je n'ai jamais porté quelque chose d'aussi confortable et élégant. Je me sens belle et puissante. Merci !"</em>
-                                        </p>
-                                    </blockquote>
-                                    <figcaption class="blockquote-footer">
-                                        Céline D.
-                                    </figcaption>
-                                </figure>
-                                <div class="text-warning mt-auto text-center">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="temoignage-card">
+                        <blockquote>
+                            "Je n'ai jamais porté quelque chose d'aussi confortable et élégant. Je me sens belle et
+                            puissante. Merci !"
+                        </blockquote>
+                        <cite>Céline D.</cite>
+                        <div class="stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
                     </div>
-
                 </div>
             </div>
         </section>
 
     </main>
 
-    <!-- FOOTER -->
-    <footer class="pieds-de-page  py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Nous suivre</h5>
-                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank" class=" me-3"><i class="fab fa-facebook-f fa-2x"></i></a>
-                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank" class=" me-3"><i class="fab fa-instagram fa-2x"></i></a>
-                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank"><i class="fab fa-tiktok fa-2x"></i></a>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Service client</h5>
-                    <ul class="list-unstyled sections-footer">
-                        <li><a href="./pages/contactez-nous.html" class="">Contactez nous</a></li>
-                        <li><a href="./pages/notre-politique.html" class="">Politique de retour et remboursement</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4 mb-4 sections-footer">
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-location-dot me-2 mt-1"></i>
-                         Abidjan, Côte d'Ivoire
-                    </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fab fa-whatsapp me-2 mt-1"></i> 
-                        <a href="https://wa.me/+2250778544813" target="_blank">+225 0778 544813</a>
-                    </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-envelope me-2 mt-1"></i> 
-                        <a href="mailto:bossechrist69@gmail.com">contactmonintime@gmail.com</a>
-                    </p>
+    <!-- ================= FOOTER ================= -->
+    <footer class="pieds-de-page">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3 class="titre-footer">Nous suivre</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank"
+                        aria-label="Facebook">
+                        <img src="./assets/icons/facebook.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank"
+                        aria-label="Instagram">
+                        <img src="./assets/icons/instagram.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank"
+                        aria-label="TikTok">
+                        <img src="./assets/icons/tiktok.svg" alt="" width="30" height="30">
+                    </a>
                 </div>
             </div>
-            <hr class="text-white-50">
-            <div class="row">
-                <div class="col text-center">
-                    <p class="small">&copy; 2025 Mon Intime. Tous droits réservés.</p>
+
+            <div class="footer-section">
+                <h3 class="titre-footer">Service client</h3>
+                <ul class="footer-links">
+                    <li><a href="./pages/contactez-nous.html">Contactez nous</a></li>
+                    <li><a href="./pages/notre-politique.html">Politique de retour et remboursement</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="titre-footer">Contact</h3>
+                <div class="contact-info">
+                    <p>
+                        <img src="./assets/icons/localisation.svg" alt="" width="20" height="20">
+                        <span>Abidjan, Côte d'Ivoire</span>
+                    </p>
+                    <p>
+                        <img src="./assets/icons/whatsapp.svg" alt="" width="20" height="20">
+                        <a href="https://wa.me/2250778544813" target="_blank">+225 0778 544813</a>
+                    </p>
+                    <p>
+                        <img src="./assets/icons/email.svg" alt="" width="20" height="20">
+                        <a href="mailto:contactmonintime@gmail.com">contactmonintime@gmail.com</a>
+                    </p>
                 </div>
             </div>
         </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mon Intime. Tous droits réservés.</p>
+        </div>
     </footer>
-
-    <script src="./assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 
 </body>
 

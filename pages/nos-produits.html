@@ -1,1024 +1,1006 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Découvrez toutes les collections de Mon Intime : soutiens-gorge, caleçons, nuisettes et accessoires.">
     <title>Nos Produits - Mon Intime</title>
+    <meta name="description" content="Découvrez toutes les collections de Mon Intime : soutiens-gorge, caleçons, nuisettes et accessoires.">
+    <meta name="keywords" content="Mon Intime, lingerie, soutiens-gorge, caleçons, nuisettes, accessoires, collections de lingerie, boutique de lingerie à Abidjan">
+    <meta name="author" content="Mon Intime">
+    <meta name="robots" content="index, follow">
 
-    <link rel="shortcut icon" href="../assets/images/MON INTIME2.png" type="image/x-icon">
-    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../assets/css_fontawesome/all.min.css">
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Raleway:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Externe -->
     <link rel="stylesheet" href="../assets/css/styles.css">
+    
+    <!-- JS Externe -->
+    <script src="../assets/js/app.js" defer></script>
 </head>
-
 <body>
 
-    <header class="header sticky-top">
-        <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
-            <div class="container">
-
-                <a href="../index.html" class="logo-slogan text-center">
-                    <span class="logo">Mon Intime</span>
-                    <span class="slogan">La lingerie qui épouse vos secrets</span>
-                </a>
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="navbarNav">
-
-                    <ul class="navbar-nav ms-auto">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="../index.html">Accueil</a>
-                        </li>
+    <!-- ================= PRELOADER ================= -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <span class="loader-text">Mon Intime</span>
+        </div>
+    </div>
 
 
-                        <li class="nav-item dropdown">
+    <!-- ================= MODALE MARKETING ================= -->
+    <!-- Modale Newsletter -->
+    <dialog id="promo-modal" class="modal" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Fermer la fenêtre">
+                <img src="../assets/icons/fermer.svg" alt="Fermer" width="24" height="24">
+            </button>
+            <h2 id="modal-title">Sublimez votre intimité ✨</h2>
+            <p>Recevez <strong>10% de réduction</strong> sur votre première commande !</p>
 
-                            <a class="nav-link dropdown-toggle" aria-current="page" href="#"
-                                data-bs-toggle="dropdown">Produits</a>
+            <form id="newsletter-form">
+                <!-- required : bloque l'envoi si vide -->
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" required>
 
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#strings-caleçons">Caleçons</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#soutiens">Soutiens</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
+                <button type="submit" class="btn btn-primary">Je m'inscris</button>
+            </form>
+        </div>
+    </dialog>
 
-                                <li><a class="dropdown-item" href="#nuisettes">Nuisettes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#accessoires">Accessoires</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a class="nav-link" href="a-propos.html">À Propos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contactez-nous.html">Contacts</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo-link">
+                <span class="logo">Mon Intime</span>
+                <span class="sr-only">La lingerie qui épouse vos secrets</span>
+            </a>
+
+            <button class="hamburger-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+                <img src="../assets/icons/menu.svg" alt="Menu" width="30" height="30" class="icon-burger">
+            </button>
+
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                    
+                    <li class="has-dropdown">
+                        <a href="#" class="nav-link dropdown-trigger active">Produits ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#strings-calecons">Caleçons</a></li>
+                            <li><a href="#soutiens">Soutiens</a></li>
+                            <li><a href="#nuisettes">Nuisettes</a></li>
+                            <li><a href="#accessoires">Accessoires</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="a-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="contactez-nous.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
+    <!-- ================= MAIN ================= -->
     <main>
-        <div class="container py-5 text-center">
-            <h1 class="display-5">Découvrez Nos Collections Exclusives</h1>
-            <p class="lead col-md-8 mx-auto">
-                Chaque pièce de nos collections est imaginée pour célébrer votre beauté unique.
-                Explorez nos univers et trouvez la lingerie et les accessoires qui vous ressemblent.
-            </p>
-        </div>
-
-        <!-- section strings-caleçons -->
-        <section id="strings-caleçons" class="py-5">
+        
+        <!-- EN-TÊTE DE PAGE -->
+        <section class="page-header section-padding text-center">
             <div class="container">
-                <h2 class="mb-4 text-center">strings-caleçons</h2>
-                <div class="row">
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/1.jpg" class="card-img-top img-card"
-                                alt="Tanga blanc en tulle brodé transparent Voile de Nacre">
-                            <div class="card-body">
-                                <h5 class="card-title">Tanga "Voile étoilé"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text">Tulle brodé et coupe échancrée pour un effet seconde peau.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Tanga%20%22voile%20étoilé%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/cathegorie_caleçon.webp" class="card-img-top img-card"
-                                alt="Shorty noir semi-transparent Secret Noir avec une bordure en dentelle.">
-                            <div class="card-body">
-                                <h5 class="card-title">Shorty "Secret Noir"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text">Microfibre douce et bordure en dentelle scintillante pour allier confort et séduction.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Shorty%20%22Secret%20Noir%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/3.webp" class="card-img-top img-card"
-                                alt="Caleçon brésilien noir tout en dentelle florale Nuit Florale.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Nuit Florale"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text"> Dentelle florale entièrement transparente pour une silhouette sublimée.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Nuit%20Florale%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/4.jpg" class="card-img-top img-card"
-                                alt="Tanga rose en dentelle transparente sexy">
-                            <div class="card-body">
-                                <h5 class="card-title">Tanga "Désir rose"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text"> Une couleur audacieuse et une dentelle délicate pour révéler votre éclat.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Tanga%20%22Désir%20rose%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/5.jpg" class="card-img-top img-card"
-                                alt="Strings en dentelle Essentiel transparent, disponible en noir, bordeaux et blanc.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Essentiel"</h5>
-                                <p class="prix mb-2">2 500 FCFA</p>
-                                <p class="card-text"> Fine dentelle et côtés à lanières pour une touche de séduction discrète.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Essentiels%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/6.webp" class="card-img-top img-card"
-                                alt="Culotte caresse, rose pâle doux sans couture , effet seconde peau.">
-                            <div class="card-body">
-                                <h5 class="card-title">Culotte "Caresse"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text">Microfibre ultra-douce et sans couture pour un confort absolu et invisible.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20culotte%20%22caresse%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/7.webp" class="card-img-top img-card"
-                                alt="Tanga rose vif Passion avec broderie sur le devant hypersexy">
-                            <div class="card-body">
-                                <h5 class="card-title">Tanga "Passion"</h5>
-                                <p class="prix mb-2">2 500 FCFA</p>
-                                <p class="card-text">Une broderie délicate et une couleur vibrante pour une allure audacieuse.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Tanga%20%22Passion%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/8.jpg" class="card-img-top img-card"
-                                alt="String ficelle noir Discret à coupe minimaliste.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Discrèt"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text"> Coupe minimaliste et côtés ficelle pour une invisibilité parfaite sous les vêtements.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22discrèt%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/9.jpg" class="card-img-top img-card"
-                                alt="Culotte de style sportif noire avec une bande blanche à la taille.">
-                            <div class="card-body">
-                                <h5 class="card-title">Culotte "Sport Chic"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text">Coton stretch et taille à bandes graphiques pour un look moderne et décontracté.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Culotte%20%22Sport%20Chic%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/10.webp" class="card-img-top img-card"
-                                alt="Culotte confortable beige avec des panneaux en dentelle sur les côtés.">
-                            <div class="card-body">
-                                <h5 class="card-title">Culotte "Douceur"</h5>
-                                <p class="prix mb-2">2 000 FCFA</p>
-                                <p class="card-text">Une coupe confortable et des empiècements en dentelle florale pour une féminité quotidienne.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Culotte%20%22Douceur%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/11.jpg" class="card-img-top img-card"
-                                alt="Bas de bikini noir à motif fleuri avec des liens à nouer sur les hanches.">
-                            <div class="card-body">
-                                <h5 class="card-title">Bikini "Liberté"</h5>
-                                <p class="prix mb-2">1 500 FCFA</p>
-                                <p class="card-text"> Imprimé floral et liens ajustables sur les côtés pour une coupe parfaite.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Bikini%20%22Liberté%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/strings/12.webp" class="card-img-top img-card"
-                                alt="Shorty gainant taille haute Seconde Peau, disponible en plusieurs couleurs.">
-                            <div class="card-body">
-                                <h5 class="card-title">Shorty "Seconde Peau"</h5>
-                                <p class="prix mb-2">1 500 FCFA</p>
-                                <p class="card-text"> Taille haute et matière ultra-douce pour un maintien parfait et un confort absolu.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Shorty%20%22Seconde%20Peau%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <h1 class="page-title">Découvrez Nos Collections Exclusives</h1>
+                <p class="page-desc">
+                    Chaque pièce de nos collections est imaginée pour célébrer votre beauté unique. 
+                    Explorez nos univers et trouvez la lingerie et les accessoires qui vous ressemblent.
+                </p>
             </div>
         </section>
 
-        <!-- section soutient -->
-        <section id="soutiens" class="py-5">
+        <!-- ================= STRINGS & CALEÇONS ================= -->
+        <section id="strings-calecons" class="products-section section-padding">
             <div class="container">
-                <h2 class="mb-4 text-center">soutiens</h2>
-                <div class="row">
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/1.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge Céleste de couleur bleu pervenche avec armatures">
-                            <div class="card-body">
-                                <h5 class="card-title">"Céleste"</h5>
-                                <p class="prix mb-2">4 000 FCFA</p>
-                                <p class="card-text">Une coupe emboîtante et des détails en tulle pour un maintien parfait et une touche de légèreté.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Celeste%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/2.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge T-shirt noir Invisible avec une petite ouverture au centre">
-                            <div class="card-body">
-                                <h5 class="card-title">"Invisible"</h5>
-                                <p class="prix mb-2">4 000 FCFA</p>
-                                <p class="card-text">Coques lisses et effet seconde peau pour une discrétion absolue sous tous vos vêtements.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Invisible%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/3.webp" class="card-img-top img-card"
-                                alt="Bralette de sport Énergie bleu marine avec des bandes de couleur contrastantes">
-                            <div class="card-body">
-                                <h5 class="card-title">Bralette "Énergie"</h5>
-                                <p class="prix mb-2">3 000 FCFA</p>
-                                <p class="card-text">Une brassière sans armature aux bandes colorées pour un style dynamique et un confort optimal.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Bralette%20%22Energie%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/4.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge sans couture et sans armature couleur taupe modèle Nuage.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Nuage"</h5>
-                                <p class="prix mb-2">5 000 FCFA</p>
-                                <p class="card-text">Matière ultra-douce et sans armature pour une sensation de liberté et un confort inégalé.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Nuage%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/5.jpg" class="card-img-top img-card"
-                                alt="Bralette longue Bohème en dentelle noire, sans armature">
-                            <div class="card-body">
-                                <h5 class="card-title">Bralette "Bohème"</h5>
-                                <p class="prix mb-2">4 500 FCFA</p>
-                                <p class="card-text">Bralette  longue tout en dentelle qui se dévoile subtilement sous un chemisier.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Bralette%20%22Bohème%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/cathegorie_soutiens_gorge.webp"
-                                class="card-img-top img-card" alt="Soutien-gorge bralette Poésie en dentelle noire, vu de profil">
-                            <div class="card-body">
-                                <h5 class="card-title">Bralette "Poésie"</h5>
-                                <p class="prix mb-2">4 000 FCFA</p>
-                                <p class="card-text">Bralette Coupe triangle sans armature pour un décolleté naturel et une allure délicate.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Bralette%20%22Poésie%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/7.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge emboîtant Divin en dentelle blanche avec armatures">
-                            <div class="card-body">
-                                <h5 class="card-title">"Divin"</h5>
-                                <p class="prix mb-2">4 500 FCFA</p>
-                                <p class="card-text">Une dentelle florale et un maintien parfait pour une poitrine sublimée au quotidien.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Divin%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/8.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge Idylle en dentelle couleur nude avec armatures">
-                            <div class="card-body">
-                                <h5 class="card-title">"Idylle"</h5>
-                                <p class="prix mb-2">4 500 FCFA</p>
-                                <p class="card-text">La finesse de la dentelle couleur peau pour un effet à la fois invisible et sensuel.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Soutien-gorge%20%22Idylle%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/9.webp" class="card-img-top img-card"
-                                alt="Soutien-gorge transparent Jardin Secret avec des broderies noires">
-                            <div class="card-body">
-                                <h5 class="card-title">"Jardin Secret"</h5>
-                                <p class="prix mb-2">5 000 FCFA</p>
-                                <p class="card-text">Tulle transparent et broderies florales délicates pour un effet tatouage et sexy sur la peau.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Soutien%20%22Jardin%20Secret%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/10.jpeg" class="card-img-top img-card"
-                                alt="Une dentelle noire subtilement posée sur un fond rouge pour un jeu de couleurs sensuel">
-                            <div class="card-body">
-                                <h5 class="card-title">"Passion Noire"</h5>
-                                <p class="prix mb-2">4 500 FCFA</p>
-                                <p class="card-text">Une dentelle noire avec du rouge subtile pour un jeu de couleurs sensuel.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Passion%20Noire%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/11.webp" class="card-img-top img-card"
-                                alt="Soutien-gorge Passion en dentelle noire avec des reflets rouges">
-                            <div class="card-body">
-                                <h5 class="card-title"> Corbeille "Éclat"</h5>
-                                <p class="prix mb-2">4 000 FCFA</p>
-                                <p class="card-text">soutient aux couleur vitaminée et une forme corbeille pour un décolleté beaux et lumineux.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Corbeille%20%22Éclat%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/soutient_gorge/12.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge Murmure">
-                            <div class="card-body">
-                                <h5 class="card-title">Push-up "Vertige"</h5>
-                                <p class="prix mb-2">4 500 FCFA</p>
-                                <p class="card-text">Un décolleté plongeant et une attache sur le devant pour une silhouette spectaculaire</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Push-up%20%22Éclat%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- section nuisettes -->
-        <section id="nuisettes" class="py-5">
-            <div class="container">
-                <h2 class="mb-4 text-center">nuisettes</h2>
-                <div class="row">
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/1.jpg" class="card-img-top img-card"
-                                alt="Nuisette noire Mystère en satin avec un grand empiècement en dentelle dans le dos">
-                            <div class="card-body">
-                                <h5 class="card-title">"Mystère"</h5>
-                                <p class="prix mb-2">12 000 FCFA</p>
-                                <p class="card-text">Satin fluide et un dos spectaculaire en dentelle croisée pour une séduction subtile.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Mystère%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/2.webp" class="card-img-top img-card"
-                                alt="Nuisette simple Clair de Lune en satin blanc avec de fines bretelles">
-                            <div class="card-body">
-                                <h5 class="card-title">"Clair de Lune"</h5>
-                                <p class="prix mb-2">12 000 FCFA</p>
-                                <p class="card-text">Une coupe minimaliste et la pureté du satin blanc pour des nuits douces et élégantes.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Clair%20de%20Lune%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/3.webp" class="card-img-top img-card"
-                                alt="Nuisette courte Passion en satin rouge vif avec un décolleté en V">
-                            <div class="card-body">
-                                <h5 class="card-title">"Passion Rouge Satin"</h5>
-                                <p class="prix mb-2">12 000 FCFA</p>
-                                <p class="card-text">La caresse du satin et une couleur rouge intense pour des moments inoubliables</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Passion%20Rouge%20Satin%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/4.jpg" class="card-img-top img-card"
-                                alt="Nuisette Divine blanche transparente avec un bustier en dentelle, très fendue sur string blanc transparent hyper sexy ">
-                            <div class="card-body">
-                                <h5 class="card-title">"blanche Divine"</h5>
-                                <p class="prix mb-2">18 000 FCFA</p>
-                                <p class="card-text">nuisette  transparente fendue avec jeu de lanières et de dentelle pour une silhouette inoubliable.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Blanche%20Divine%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/5.webp" class="card-img-top img-card"
-                                alt="nuisette noir semi-transparente Nocturne avec une ceinture en satin.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Transparence Nocturne"</h5>
-                                <p class="prix mb-2">15 000 FCFA</p>
-                                <p class="card-text">nuisette en voile de mousseline, semi-transparente et des finitions en dentelle pour un look élégant.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Transparence%20Nocturne%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/6.webp" class="card-img-top img-card"
-                                alt="Nuisette babydoll divine noire avec un haut en dentelle et fendue.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Divine Noire"</h5>
-                                <p class="prix mb-2">18 000 FCFA</p>
-                                <p class="card-text">nuisette fendue sur les côtés pour un jeu de séduction.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Divine%20Noire%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/cathegorie_nuisettes.webp"
-                                class="card-img-top img-card" alt="Nuisette rose Délice, semi-transparente avec un buste en dentelle ">
-                            <div class="card-body">
-                                <h5 class="card-title">"Délice"</h5>
-                                <p class="prix mb-2">15 000 FCFA</p>
-                                <p class="card-text">le haut en dentelle, léger et semi-transparente soyez craquante</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Délice%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/8.webp" class="card-img-top img-card"
-                                alt="Nuisette rose pâle Rêverie avec des broderies de dentelle blanche sur le buste">
-                            <div class="card-body">
-                                <h5 class="card-title">"Rêverie rose"</h5>
-                                <p class="prix mb-2">15 000 FCFA</p>
-                                <p class="card-text">nuisette rose poudré et broderies en dentelle ivoire pour une allure douce,romantique, et subtilement dévoilée..</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Rêverie%20Rose%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/9.webp" class="card-img-top img-card"
-                                alt="Soutien-gorge Murmure">
-                            <div class="card-body">
-                                <h5 class="card-title">"Rêverie noire"</h5>
-                                <p class="prix mb-2">15 000 FCFA</p>
-                                <p class="card-text">nuisette noire avec broderies en dentelle noire  pour une silhouette subtilement dévoilée.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Rêverie%20Noire%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/10.jpg" class="card-img-top img-card"
-                                alt="Babydoll Flirt transparent noir avec un haut en dentelle">
-                            <div class="card-body">
-                                <h5 class="card-title">Babydoll "Flirt"</h5>
-                                <p class="prix mb-2">18 000 FCFA</p>
-                                <p class="card-text">Bodydoll transparent léger avec dentelle délicate, rehaussé d'un petit nœud en satin sexy! .</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Babydoll%20%22Flirt%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/11.jpg" class="card-img-top img-card"
-                                alt="Nuisette Contraste noire transparente avec des détails de dentelle rose.">
-                            <div class="card-body">
-                                <h5 class="card-title">"Contraste"</h5>
-                                <p class="prix mb-2">15 000 FCFA</p>
-                                <p class="card-text">nuisette noir transparente avec une fine dentelle de couleur passion en dessous.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20%22Contraste%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/nuissette/12.webp" class="card-img-top img-card"
-                                alt="Guêpière Signature moulante en dentelle noire avec porte-jarretelles">
-                            <div class="card-body">
-                                <h5 class="card-title">Guêpière "Signature"</h5>
-                                <p class="prix mb-2">18 000 FCFA</p>
-                                <p class="card-text">Guêpière tout en dentelle avec porte-jarretelles intégré pour une allure attirante.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Guêpière%20%22Signature%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- === ACCESSOIRES === -->
-        <section id="accessoires" class="py-5">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <h2 class="mb-3">Accessoires</h2>
-                    <p class="lead col-md-8 mx-auto">La touche finale qui définit votre style. Découvrez notre sélection
-                        d'accessoires de mode pour compléter votre look.</p>
-                </div>
-
-                <!-- gaines et silhouette -->
-                <hr class="my-4">
-                <h3 class="mb-4 text-center">Gaines & Silhouette</h3>
-                <div class="row">
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/1.jpg" class="card-img-top img-card"
-                                alt="Culotte gainante taille haute Silhouette de couleur beige.">
-                            <div class="card-body">
-                                <h5 class="card-title">Culotte "Silhouette"</h5>
-                                <p class="prix mb-2">7 000 FCFA</p>
-                                <p class="card-text">culotte taille haute confortable avec panneaux de renfort pour un effet ventre plat immédiat et discret.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Culotte%20%22Silhouette%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/2.webp" class="card-img-top img-card"
-                                alt="Gaine-culotte noire Taille Fine qui monte jusqu'a sous la poitrine.">
-                            <div class="card-body">
-                                <h5 class="card-title">Gaine "Taille Fine"</h5>
-                                <p class="prix mb-2">7 000 FCFA</p>
-                                <p class="card-text">Une gaine qui monte très haut pour lisser la taille et le ventre en tout confort.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Gaine%20%22Taille%20Fine%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/3.jpg" class="card-img-top img-card"
-                                alt="Gaine-shorty style corset avec fermeture à agrafes sur le devant">
-                            <div class="card-body">
-                                <h5 class="card-title">Gaine "Corset"</h5>
-                                <p class="prix mb-2">8 000 FCFA</p>
-                                <p class="card-text">Maintien renforcé avec agrafes réglables pour une taille visiblement affinée et des cuisses lissées.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Gaine%20%22Corset%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/4.jpg" class="card-img-top img-card"
-                                alt="Gaine noire Maintien Absolu avec des bandes de renfort horizontales">
-                            <div class="card-body">
-                                <h5 class="card-title"> Gaine "Maintien Absolu"</h5>
-                                <p class="prix mb-2">8 000 FCFA</p>
-                                <p class="card-text">Gaine confortable avec des bandes de compression ciblées pour un contrôle maximal du ventre et de la taille</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Gaine%20%22Maintient%20Absolu%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/5.jpg" class="card-img-top img-card"
-                                alt="Body gainant noir avec un décolleté en U très profond.">
-                            <div class="card-body">
-                                <h5 class="card-title">Le Gainant "Plongeant"</h5>
-                                <p class="prix mb-2">10 000 FCFA</p>
-                                <p class="card-text">body avec un effet gainant pour être invisible sous vos tenues les plus audacieuses.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Le%20Gainant%20%22Plongeant%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/6.jpg" class="card-img-top img-card"
-                                alt="Body gainant beige Icône avec des bonnets structurés en dentelle.">
-                            <div class="card-body">
-                                <h5 class="card-title">Le Gainant "Beige"</h5>
-                                <p class="prix mb-2">10 000 FCFA</p>
-                                <p class="card-text">Une structure de maintien classique et des détails en dentelle pour une silhouette vintage sublimée</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Le%20Gainant%20%22Belge%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/7.jpg" class="card-img-top img-card"
-                                alt="Body gainant sans couture Seconde Peau de couleur chair">
-                            <div class="card-body">
-                                <h5 class="card-title">Body "Seconde Peau"</h5>
-                                <p class="prix mb-2">10 000 FCFA</p>
-                                <p class="card-text">Body gainant matière ultra-lisse et sans couture pour un effet lissant totalement invisible et confortable.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Body%20%22Seconde%20Peau%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/gaine/8.webp" class="card-img-top img-card"
-                                alt="Body gainant Élégance entièrement en dentelle blanche">
-                            <div class="card-body">
-                                <h5 class="card-title">Body "Élégance"</h5>
-                                <p class="prix mb-2">10 000 FCFA</p>
-                                <p class="card-text">La finesse de la dentelle alliée à un effet gainant pour une pièce de lingerie inoubliable.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Body%20%22Élégance%22%0A%20J%27aimerais%20passez%20une%20commande.""
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- lunette tendances et de soleil -->
-                <hr class="mt-5 mb-4">
-                <h3 class="mb-4 text-center">Lunettes de Soleil</h3>
-                <div class="row">
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/1.jpg" class="card-img-top img-card"
-                                alt="Lunettes de soleil Star avec une large monture carrée noire."">
-                            <div class="card-body">
-                                <h5 class="card-title">Lunettes "Star"</h5>
-                                <p class="prix mb-2">8 000 FCFA</p>
-                                <p class="card-text">Une monture carrée oversize pour un look de star audacieux et un style affirmé.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Star%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/2.webp" class="card-img-top img-card"
-                                alt="Lunettes de soleil Iconique noires avec une monture géométrique style œil de chat.">
-                            <div class="card-body">
-                                <h5 class="card-title">Lunettes "Iconique"</h5>
-                                <p class="prix mb-2">8 000 FCFA</p>
-                                <p class="card-text">Une forme "œil de chat" revisitée avec des angles modernes pour une touche de caractère.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Iconique%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/3.jpg" class="card-img-top img-card"
-                                alt="Lunettes de soleil Diva noires avec une monture classique en œil de chat.">
-                            <div class="card-body">
-                                <h5 class="card-title">Lunettes "Diva"</h5>
-                                <p class="prix mb-2">9 000 FCFA</p>
-                                <p class="card-text">La forme "œil de chat" intemporelle pour une allure féminine, glamour et sophistiquée.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Diva%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/4.jpg" class="card-img-top img-card"
-                                alt="Lunettes de soleil Rétro avec une monture ronde noire et des branches détaillées.">
-                            <div class="card-body">
-                                <h5 class="card-title">Lunettes "Rétro"</h5>
-                                <p class="prix mb-2">10 000 FCFA</p>
-                                <p class="card-text">Une monture ronde et des détails originaux pour un style vintage unique.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Rétro%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/cathegorie_accessoires.jpg" class="card-img-top img-card"
-                                alt="Lunettes de soleil Sunset de style aviateur avec une monture fine et de grands verres oranges.">
-                            <div class="card-body">
-                                <h5 class="card-title">Lunettes "Sunset"</h5>
-                                <p class="prix mb-2">10 000 FCFA</p>
-                                <p class="card-text">Une monture aviateur moderne et des verres teintés chauds pour un look audacieux.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Sunset%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/6.jpg" class="card-img-top img-card"
-                                alt="Lunettes de soleil classiques Pilote avec une fine monture en métal doré">
-                            <div class="card-body">
-                                <h5 class="card-title"> Lunettes "Pilote"</h5>
-                                <p class="prix mb-2">9 000 FCFA</p>
-                                <p class="card-text">La monture aviateur iconique et intemporelle pour un style décontracté et affirmé.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Pilote%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/7.jpg" class="card-img-top img-card"
-                                alt="Lunettes de soleil carrées oversize Bohème avec des verres teintés en rose.">
-                            <div class="card-body">
-                                <h5 class="card-title"> Lunettes Carrée "Bohème"</h5>
-                                <p class="prix mb-2">12 000 FCFA</p>
-                                <p class="card-text">Une forme carrée oversize et des verres roses pour une touche de couleur et un style rétro-chic.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20Carrée%20%22Bohème%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/lunettes/8.jpeg" class="card-img-top img-card"
-                                alt="Lunettes de soleil Vision de style masque futuriste avec un verre miroir">
-                            <div class="card-body">
-                                <h5 class="card-title">Lunettes "Vision"</h5>
-                                <p class="prix mb-2">12 000 FCFA</p>
-                                <p class="card-text">Un design masque futuriste et des verres miroirs pour un look unique et tendance.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Vision%22%0A%20J%27aimerais%20passez%20une%20commande"
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-
+                <div class="section-header text-center">
+                    <h2>Strings & Caleçons</h2>
                 </div>
                 
-                <!-- chapeaux et  casquettes -->
-                <hr class="mt-5 mb-4">
-                <h3 class="mb-4 text-center">Chapeaux &amp; casquettes </h3>
-                <div class="row">
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/chapeau/chapeau1.jpg" class="card-img-top img-card"
-                                alt="Grande capeline Riviera en paille tressée à larges bords.">
-                            <div class="card-body">
-                                <h5 class="card-title">Capeline "Riviera"</h5>
-                                <p class="prix mb-2">5 000 FCFA</p>
-                                <p class="card-text">Un large bord pour une protection solaire maximale et une allure glamour intemporelle.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Capeline%20%22Riviera%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/1.jpg" alt="Tanga blanc en tulle brodé transparent Voile de Nacre" loading="lazy">
                         </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/chapeau/chapeau2.jpg" class="card-img-top img-card"
-                                alt="Chapeau de paille Belle avec un ruban blanc à pois noirs">
-                            <div class="card-body">
-                                <h5 class="card-title">Chapeau "Belle"</h5>
-                                <p class="prix mb-2">5 000 FCFA</p>
-                                <p class="card-text">La touche de fantaisie d'un ruban à pois pour un style estival chic et pétillant.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Chapeau%20%22Belle%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Tanga "Voile étoilé"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Tulle brodé et coupe échancrée pour un effet seconde peau.</p>
                         </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/chapeau/chapeau3.webp" class="card-img-top img-card"
-                                alt="Casquette de baseball rose pâle Fleur avec une rose rouge brodée">
-                            <div class="card-body">
-                                <h5 class="card-title">Casquette "Fleur"</h5>
-                                <p class="prix mb-2">4 000 FCFA</p>
-                                <p class="card-text">Une casquette en coton doux avec une délicate broderie rose pour une touche élégante.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Casquette%20%22Fleur%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Tanga%20%22voile%20étoilé%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
                         </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100">
-                            <img src="../assets/images/accessoires/chapeau/chapeau4.jpg" class="card-img-top img-card"
-                                alt="Soutien-gorge Murmure">
-                            <div class="card-body">
-                                <h5 class="card-title">casquette "Adidas"</h5>
-                                <p class="prix mb-2">4 000 FCFA</p>
-                                <p class="card-text">casquette style décontractés.</p>
-                            </div>
-                            <div class="card-footer bg-transparent border-0 text-center">
-                                <a href="https://wa.me/2250778544813?text=Article%3A%20Casquette%20%22Adidas%22%0A%20J%27aimerais%20passez%20une%20commande."
-                                    class="btn btn-sm bouton bouton-inverse" target="_blank">Commandez</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                    </article>
 
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/cathegorie_caleçon.webp" alt="Shorty noir semi-transparent Secret Noir avec une bordure en dentelle." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Shorty "Secret Noir"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Microfibre douce et bordure en dentelle scintillante pour allier confort et séduction.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Shorty%20%22Secret%20Noir%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/3.webp" alt="Caleçon brésilien noir tout en dentelle florale Nuit Florale." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Nuit Florale"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Dentelle florale entièrement transparente pour une silhouette sublimée.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Nuit%20Florale%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/4.jpg" alt="Tanga rose en dentelle transparente sexy" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Tanga "Désir rose"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Une couleur audacieuse et une dentelle délicate pour révéler votre éclat.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Tanga%20%22Désir%20rose%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/5.jpg" alt="Strings en dentelle Essentiel transparent, disponible en noir, bordeaux et blanc." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Essentiel"</h3>
+                            <p class="product-price">2 500 FCFA</p>
+                            <p class="product-desc">Fine dentelle et côtés à lanières pour une touche de séduction discrète.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Essentiels%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/6.webp" alt="Culotte caresse, rose pâle doux sans couture , effet seconde peau." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Culotte "Caresse"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Microfibre ultra-douce et sans couture pour un confort absolu et invisible.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20culotte%20%22caresse%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/7.webp" alt="Tanga rose vif Passion avec broderie sur le devant hypersexy" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Tanga "Passion"</h3>
+                            <p class="product-price">2 500 FCFA</p>
+                            <p class="product-desc">Une broderie délicate et une couleur vibrante pour une allure audacieuse.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Tanga%20%22Passion%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/8.jpg" alt="String ficelle noir Discret à coupe minimaliste." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Discrèt"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Coupe minimaliste et côtés ficelle pour une invisibilité parfaite sous les vêtements.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22discrèt%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/9.jpg" alt="Culotte de style sportif noire avec une bande blanche à la taille." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Culotte "Sport Chic"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Coton stretch et taille à bandes graphiques pour un look moderne et décontracté.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Culotte%20%22Sport%20Chic%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/10.webp" alt="Culotte confortable beige avec des panneaux en dentelle sur les côtés." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Culotte "Douceur"</h3>
+                            <p class="product-price">2 000 FCFA</p>
+                            <p class="product-desc">Une coupe confortable et des empiècements en dentelle florale pour une féminité quotidienne.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Culotte%20%22Douceur%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/11.jpg" alt="Bas de bikini noir à motif fleuri avec des liens à nouer sur les hanches." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Bikini "Liberté"</h3>
+                            <p class="product-price">1 500 FCFA</p>
+                            <p class="product-desc">Imprimé floral et liens ajustables sur les côtés pour une coupe parfaite.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Bikini%20%22Liberté%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/strings/12.webp" alt="Shorty gainant taille haute Seconde Peau, disponible en plusieurs couleurs." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Shorty "Seconde Peau"</h3>
+                            <p class="product-price">1 500 FCFA</p>
+                            <p class="product-desc">Taille haute et matière ultra-douce pour un maintien parfait et un confort absolu.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Shorty%20%22Seconde%20Peau%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                </div>
             </div>
         </section>
+
+        <!-- ================= SOUTIENS ================= -->
+        <section id="soutiens" class="products-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Soutiens</h2>
+                </div>
+                
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/1.jpg" alt="Soutien-gorge Céleste de couleur bleu pervenche avec armatures" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Céleste"</h3>
+                            <p class="product-price">4 000 FCFA</p>
+                            <p class="product-desc">Une coupe emboîtante et des détails en tulle pour un maintien parfait et une touche de légèreté.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Celeste%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/2.jpg" alt="Soutien-gorge T-shirt noir Invisible avec une petite ouverture au centre" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Invisible"</h3>
+                            <p class="product-price">4 000 FCFA</p>
+                            <p class="product-desc">Coques lisses et effet seconde peau pour une discrétion absolue sous tous vos vêtements.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Invisible%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/3.webp" alt="Bralette de sport Énergie bleu marine avec des bandes de couleur contrastantes" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Bralette "Énergie"</h3>
+                            <p class="product-price">3 000 FCFA</p>
+                            <p class="product-desc">Une brassière sans armature aux bandes colorées pour un style dynamique et un confort optimal.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Bralette%20%22Energie%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/4.jpg" alt="Soutien-gorge sans couture et sans armature couleur taupe modèle Nuage." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Nuage"</h3>
+                            <p class="product-price">5 000 FCFA</p>
+                            <p class="product-desc">Matière ultra-douce et sans armature pour une sensation de liberté et un confort inégalé.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Nuage%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/5.jpg" alt="Bralette longue Bohème en dentelle noire, sans armature" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Bralette "Bohème"</h3>
+                            <p class="product-price">4 500 FCFA</p>
+                            <p class="product-desc">Bralette longue tout en dentelle qui se dévoile subtilement sous un chemisier.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Bralette%20%22Bohème%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/cathegorie_soutiens_gorge.webp" alt="Soutien-gorge bralette Poésie en dentelle noire, vu de profil" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Bralette "Poésie"</h3>
+                            <p class="product-price">4 000 FCFA</p>
+                            <p class="product-desc">Bralette Coupe triangle sans armature pour un décolleté naturel et une allure délicate.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Bralette%20%22Poésie%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/7.jpg" alt="Soutien-gorge emboîtant Divin en dentelle blanche avec armatures" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Divin"</h3>
+                            <p class="product-price">4 500 FCFA</p>
+                            <p class="product-desc">Une dentelle florale et un maintien parfait pour une poitrine sublimée au quotidien.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Divin%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/8.jpg" alt="Soutien-gorge Idylle en dentelle couleur nude avec armatures" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Idylle"</h3>
+                            <p class="product-price">4 500 FCFA</p>
+                            <p class="product-desc">La finesse de la dentelle couleur peau pour un effet à la fois invisible et sensuel.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Soutien-gorge%20%22Idylle%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/9.webp" alt="Soutien-gorge transparent Jardin Secret avec des broderies noires" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Jardin Secret"</h3>
+                            <p class="product-price">5 000 FCFA</p>
+                            <p class="product-desc">Tulle transparent et broderies florales délicates pour un effet tatouage et sexy sur la peau.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Soutien%20%22Jardin%20Secret%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/10.jpeg" alt="Une dentelle noire subtilement posée sur un fond rouge pour un jeu de couleurs sensuel" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Passion Noire"</h3>
+                            <p class="product-price">4 500 FCFA</p>
+                            <p class="product-desc">Une dentelle noire avec du rouge subtile pour un jeu de couleurs sensuel.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Passion%20Noire%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/11.webp" alt="Soutien-gorge Passion en dentelle noire avec des reflets rouges" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Corbeille "Éclat"</h3>
+                            <p class="product-price">4 000 FCFA</p>
+                            <p class="product-desc">Soutient aux couleur vitaminée et une forme corbeille pour un décolleté beaux et lumineux.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Corbeille%20%22Éclat%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/soutient_gorge/12.jpg" alt="Soutien-gorge Murmure" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Push-up "Vertige"</h3>
+                            <p class="product-price">4 500 FCFA</p>
+                            <p class="product-desc">Un décolleté plongeant et une attache sur le devant pour une silhouette spectaculaire.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Push-up%20%22Éclat%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= NUISETTES ================= -->
+        <section id="nuisettes" class="products-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Nuisettes</h2>
+                </div>
+                
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/1.jpg" alt="Nuisette noire Mystère en satin avec un grand empiècement en dentelle dans le dos" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Mystère"</h3>
+                            <p class="product-price">12 000 FCFA</p>
+                            <p class="product-desc">Satin fluide et un dos spectaculaire en dentelle croisée pour une séduction subtile.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Mystère%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/2.webp" alt="Nuisette simple Clair de Lune en satin blanc avec de fines bretelles" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Clair de Lune"</h3>
+                            <p class="product-price">12 000 FCFA</p>
+                            <p class="product-desc">Une coupe minimaliste et la pureté du satin blanc pour des nuits douces et élégantes.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Clair%20de%20Lune%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/3.webp" alt="Nuisette courte Passion en satin rouge vif avec un décolleté en V" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Passion Rouge Satin"</h3>
+                            <p class="product-price">12 000 FCFA</p>
+                            <p class="product-desc">La caresse du satin et une couleur rouge intense pour des moments inoubliables.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Passion%20Rouge%20Satin%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/4.jpg" alt="Nuisette Divine blanche transparente avec un bustier en dentelle, très fendue sur string blanc transparent hyper sexy " loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Blanche Divine"</h3>
+                            <p class="product-price">18 000 FCFA</p>
+                            <p class="product-desc">Nuisette transparente fendue avec jeu de lanières et de dentelle pour une silhouette inoubliable.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Blanche%20Divine%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/5.webp" alt="nuisette noir semi-transparente Nocturne avec une ceinture en satin." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Transparence Nocturne"</h3>
+                            <p class="product-price">15 000 FCFA</p>
+                            <p class="product-desc">Nuisette en voile de mousseline, semi-transparente et des finitions en dentelle pour un look élégant.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Transparence%20Nocturne%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/6.webp" alt="Nuisette babydoll divine noire avec un haut en dentelle et fendue." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Divine Noire"</h3>
+                            <p class="product-price">18 000 FCFA</p>
+                            <p class="product-desc">Nuisette fendue sur les côtés pour un jeu de séduction.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Divine%20Noire%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/cathegorie_nuisettes.webp" alt="Nuisette rose Délice, semi-transparente avec un buste en dentelle " loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Délice"</h3>
+                            <p class="product-price">15 000 FCFA</p>
+                            <p class="product-desc">Le haut en dentelle, léger et semi-transparente, soyez craquante.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Délice%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/8.webp" alt="Nuisette rose pâle Rêverie avec des broderies de dentelle blanche sur le buste" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Rêverie Rose"</h3>
+                            <p class="product-price">15 000 FCFA</p>
+                            <p class="product-desc">Nuisette rose poudré et broderies en dentelle ivoire pour une allure douce, romantique, et subtilement dévoilée.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Rêverie%20Rose%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/9.webp" alt="Soutien-gorge Murmure" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Rêverie Noire"</h3>
+                            <p class="product-price">15 000 FCFA</p>
+                            <p class="product-desc">Nuisette noire avec broderies en dentelle noire pour une silhouette subtilement dévoilée.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Rêverie%20Noire%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/10.jpg" alt="Babydoll Flirt transparent noir avec un haut en dentelle" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Babydoll "Flirt"</h3>
+                            <p class="product-price">18 000 FCFA</p>
+                            <p class="product-desc">Bodydoll transparent léger avec dentelle délicate, rehaussé d'un petit nœud en satin sexy !</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Babydoll%20%22Flirt%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/11.jpg" alt="Nuisette Contraste noire transparente avec des détails de dentelle rose." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">"Contraste"</h3>
+                            <p class="product-price">15 000 FCFA</p>
+                            <p class="product-desc">Nuisette noir transparente avec une fine dentelle de couleur passion en dessous.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20%22Contraste%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/nuissette/12.webp" alt="Guêpière Signature moulante en dentelle noire avec porte-jarretelles" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Guêpière "Signature"</h3>
+                            <p class="product-price">18 000 FCFA</p>
+                            <p class="product-desc">Guêpière tout en dentelle avec porte-jarretelles intégré pour une allure attirante.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Guêpière%20%22Signature%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ACCESSOIRES ================= -->
+        <section id="accessoires" class="products-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Accessoires</h2>
+                    <p class="page-desc" style="margin-top: 1rem;">
+                        La touche finale qui définit votre style. Découvrez notre sélection d'accessoires de mode pour compléter votre look.
+                    </p>
+                </div>
+                
+                <!-- Sous-catégorie : Gaines & Silhouette -->
+                <h3 class="sub-category-title text-center" style="margin: 3rem 0 2rem;">Gaines & Silhouette</h3>
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/1.jpg" alt="Culotte gainante taille haute Silhouette de couleur beige." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Culotte "Silhouette"</h3>
+                            <p class="product-price">7 000 FCFA</p>
+                            <p class="product-desc">Culotte taille haute confortable avec panneaux de renfort pour un effet ventre plat immédiat et discret.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Culotte%20%22Silhouette%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/2.webp" alt="Gaine-culotte noire Taille Fine qui monte jusqu'a sous la poitrine." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Gaine "Taille Fine"</h3>
+                            <p class="product-price">7 000 FCFA</p>
+                            <p class="product-desc">Une gaine qui monte très haut pour lisser la taille et le ventre en tout confort.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Gaine%20%22Taille%20Fine%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/3.jpg" alt="Gaine-shorty style corset avec fermeture à agrafes sur le devant" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Gaine "Corset"</h3>
+                            <p class="product-price">8 000 FCFA</p>
+                            <p class="product-desc">Maintien renforcé avec agrafes réglables pour une taille visiblement affinée et des cuisses lissées.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Gaine%20%22Corset%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/4.jpg" alt="Gaine noire Maintien Absolu avec des bandes de renfort horizontales" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Gaine "Maintien Absolu"</h3>
+                            <p class="product-price">8 000 FCFA</p>
+                            <p class="product-desc">Gaine confortable avec des bandes de compression ciblées pour un contrôle maximal du ventre et de la taille.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Gaine%20%22Maintient%20Absolu%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/5.jpg" alt="Body gainant noir avec un décolleté en U très profond." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Le Gainant "Plongeant"</h3>
+                            <p class="product-price">10 000 FCFA</p>
+                            <p class="product-desc">Body avec un effet gainant pour être invisible sous vos tenues les plus audacieuses.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Le%20Gainant%20%22Plongeant%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/6.jpg" alt="Body gainant beige Icône avec des bonnets structurés en dentelle." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Le Gainant "Beige"</h3>
+                            <p class="product-price">10 000 FCFA</p>
+                            <p class="product-desc">Une structure de maintien classique et des détails en dentelle pour une silhouette vintage sublimée.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Le%20Gainant%20%22Belge%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/7.jpg" alt="Body gainant sans couture Seconde Peau de couleur chair" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Body "Seconde Peau"</h3>
+                            <p class="product-price">10 000 FCFA</p>
+                            <p class="product-desc">Body gainant matière ultra-lisse et sans couture pour un effet lissant totalement invisible et confortable.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Body%20%22Seconde%20Peau%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/gaine/8.webp" alt="Body gainant Élégance entièrement en dentelle blanche" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Body "Élégance"</h3>
+                            <p class="product-price">10 000 FCFA</p>
+                            <p class="product-desc">La finesse de la dentelle alliée à un effet gainant pour une pièce de lingerie inoubliable.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Body%20%22Élégance%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sous-catégorie : Lunettes de Soleil -->
+                <h3 class="sub-category-title text-center" style="margin: 4rem 0 2rem;">Lunettes de Soleil</h3>
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/1.jpg" alt="Lunettes de soleil Star avec une large monture carrée noire." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Star"</h3>
+                            <p class="product-price">8 000 FCFA</p>
+                            <p class="product-desc">Une monture carrée oversize pour un look de star audacieux et un style affirmé.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Star%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/2.webp" alt="Lunettes de soleil Iconique noires avec une monture géométrique style œil de chat." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Iconique"</h3>
+                            <p class="product-price">8 000 FCFA</p>
+                            <p class="product-desc">Une forme "œil de chat" revisitée avec des angles modernes pour une touche de caractère.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Iconique%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/3.jpg" alt="Lunettes de soleil Diva noires avec une monture classique en œil de chat." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Diva"</h3>
+                            <p class="product-price">9 000 FCFA</p>
+                            <p class="product-desc">La forme "œil de chat" intemporelle pour une allure féminine, glamour et sophistiquée.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Diva%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/4.jpg" alt="Lunettes de soleil Rétro avec une monture ronde noire et des branches détaillées." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Rétro"</h3>
+                            <p class="product-price">10 000 FCFA</p>
+                            <p class="product-desc">Une monture ronde et des détails originaux pour un style vintage unique.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Rétro%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/cathegorie_accessoires.jpg" alt="Lunettes de soleil Sunset de style aviateur avec une monture fine et de grands verres oranges." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Sunset"</h3>
+                            <p class="product-price">10 000 FCFA</p>
+                            <p class="product-desc">Une monture aviateur moderne et des verres teintés chauds pour un look audacieux.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Sunset%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/6.jpg" alt="Lunettes de soleil classiques Pilote avec une fine monture en métal doré" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Pilote"</h3>
+                            <p class="product-price">9 000 FCFA</p>
+                            <p class="product-desc">La monture aviateur iconique et intemporelle pour un style décontracté et affirmé.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Pilote%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/7.jpg" alt="Lunettes de soleil carrées oversize Bohème avec des verres teintés en rose." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes Carrée "Bohème"</h3>
+                            <p class="product-price">12 000 FCFA</p>
+                            <p class="product-desc">Une forme carrée oversize et des verres roses pour une touche de couleur et un style rétro-chic.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20Carrée%20%22Bohème%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/lunettes/8.jpeg" alt="Lunettes de soleil Vision de style masque futuriste avec un verre miroir" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Lunettes "Vision"</h3>
+                            <p class="product-price">12 000 FCFA</p>
+                            <p class="product-desc">Un design masque futuriste et des verres miroirs pour un look unique et tendance.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Lunette%20%22Vision%22%0A%20J%27aimerais%20passez%20une%20commande" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sous-catégorie : Chapeaux & casquettes -->
+                <h3 class="sub-category-title text-center" style="margin: 4rem 0 2rem;">Chapeaux & casquettes</h3>
+                <div class="products-grid">
+                    
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/chapeau/chapeau1.jpg" alt="Grande capeline Riviera en paille tressée à larges bords." loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Capeline "Riviera"</h3>
+                            <p class="product-price">5 000 FCFA</p>
+                            <p class="product-desc">Un large bord pour une protection solaire maximale et une allure glamour intemporelle.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Capeline%20%22Riviera%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/chapeau/chapeau2.jpg" alt="Chapeau de paille Belle avec un ruban blanc à pois noirs" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Chapeau "Belle"</h3>
+                            <p class="product-price">5 000 FCFA</p>
+                            <p class="product-desc">La touche de fantaisie d'un ruban à pois pour un style estival chic et pétillant.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Chapeau%20%22Belle%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/chapeau/chapeau3.webp" alt="Casquette de baseball rose pâle Fleur avec une rose rouge brodée" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Casquette "Fleur"</h3>
+                            <p class="product-price">4 000 FCFA</p>
+                            <p class="product-desc">Une casquette en coton doux avec une délicate broderie rose pour une touche élégante.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Casquette%20%22Fleur%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="../assets/images/accessoires/chapeau/chapeau4.jpg" alt="Casquette Adidas" loading="lazy">
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-title">Casquette "Adidas"</h3>
+                            <p class="product-price">4 000 FCFA</p>
+                            <p class="product-desc">Casquette classique pour un style complètement décontracté.</p>
+                        </div>
+                        <div class="product-actions">
+                            <a href="https://wa.me/2250778544813?text=Article%3A%20Casquette%20%22Adidas%22%0A%20J%27aimerais%20passez%20une%20commande." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Commandez</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
     </main>
 
-    <!-- FOOTER -->
-    <footer class="pieds-de-page  py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Nous suivre</h5>
-                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank" class=" me-3"><i class="fab fa-facebook-f fa-2x"></i></a>
-                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank" class=" me-3"><i class="fab fa-instagram fa-2x"></i></a>
-                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank"><i class="fab fa-tiktok fa-2x"></i></a>
+    <!-- ================= FOOTER ================= -->
+    <footer class="pieds-de-page">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3 class="titre-footer">Nous suivre</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank" aria-label="Facebook">
+                        <img src="../assets/icons/facebook.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank" aria-label="Instagram">
+                        <img src="../assets/icons/instagram.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank" aria-label="TikTok">
+                        <img src="../assets/icons/tiktok.svg" alt="" width="30" height="30">
+                    </a>
                 </div>
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Service client</h5>
-                    <ul class="list-unstyled sections-footer">
-                        <li><a href="contactez-nous.html" class="">Contactez nous</a></li>
-                        <li><a href="notre-politique.html" class="">Politique de retour et remboursement</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4 mb-4 sections-footer">
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-location-dot me-2 mt-1"></i>
-                         Abidjan, Côte d'Ivoire
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="titre-footer">Service client</h3>
+                <ul class="footer-links">
+                    <li><a href="contactez-nous.html">Contactez nous</a></li>
+                    <li><a href="notre-politique.html">Politique de retour et remboursement</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="titre-footer">Contact</h3>
+                <div class="contact-info">
+                    <p>
+                        <img src="../assets/icons/localisation.svg" alt="" width="20" height="20">
+                        <span>Abidjan, Côte d'Ivoire</span>
                     </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fab fa-whatsapp me-2 mt-1"></i> 
-                        <a href="https://wa.me/+2250778544813" target="_blank">+225 0778 544813</a>
+                    <p>
+                        <img src="../assets/icons/whatsapp.svg" alt="" width="20" height="20">
+                        <a href="https://wa.me/2250778544813" target="_blank">+225 0778 544813</a>
                     </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-envelope me-2 mt-1"></i> 
-                        <a href="mailto:bossechrist69@gmail.com">contactmonintime@gmail.com</a>
+                    <p>
+                        <img src="../assets/icons/email.svg" alt="" width="20" height="20">
+                        <a href="mailto:contactmonintime@gmail.com">contactmonintime@gmail.com</a>
                     </p>
                 </div>
             </div>
-            <hr class="text-white-50">
-            <div class="row">
-                <div class="col text-center">
-                    <p class="small">&copy; 2025 Mon Intime. Tous droits réservés.</p>
-                </div>
-            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mon Intime. Tous droits réservés.</p>
         </div>
     </footer>
 
-    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-
 </body>
-
 </html>

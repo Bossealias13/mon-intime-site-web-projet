@@ -1,204 +1,202 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contactez-nous - Mon Intime magasin Lingerie & Accessoires Chics</title>
-    <meta name="description"
-        content="Contactez la boutique Intime. Retrouvez notre adresse à Abidjan, notre numéro WhatsApp et contacts pour toute question sur notre lingerie et accessoires.">
+    <title>Contactez-nous - Mon Intime</title>
+    <meta name="description" content="contactez-nous pour toute question ou demande concernant nos produits et services chez Mon Intime, votre boutique de lingerie à Abidjan.">
+    <meta name="keywords" content="Mon Intime, lingerie, boutique de lingerie, Abidjan, contact, question, demande">
+    <meta name="author" content="Mon Intime">
     <meta name="robots" content="index, follow">
 
-    <meta property="og:title" content="Contactez-nous - Mon Intime">
-    <meta property="og:description"
-        content="Contactez la boutique Intime. Retrouvez notre adresse à Abidjan, notre numéro WhatsApp et contacts pour toute question sur notre lingerie et accessoires.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://monintime.com/contactez-nous">
-    <meta property="og:image" content="https://monintime.com/assets/images/og-image.jpg">
-    <meta property="og:locale" content="fr_FR">
-
-    <link rel="shortcut icon" href="../assets/images/MON INTIME2.png" type="image/x-icon">
-    <link rel="stylesheet" href="../assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="../assets/css_fontawesome/all.css">
+    <!-- Polices Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Raleway:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Externe -->
     <link rel="stylesheet" href="../assets/css/styles.css">
+    
+    <!-- JS Externe -->
+    <script src="../assets/js/app.js" defer></script>
 </head>
-
 <body>
 
-    <header class="header sticky-top">
-        <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
-            <div class="container">
+    <!-- ================= PRELOADER ================= -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <span class="loader-text">Mon Intime</span>
+        </div>
+    </div>
 
-                <a href="index.html" class="logo-slogan text-center">
-                    <span class="logo">Mon Intime</span>
-                    <span class="slogan">La lingerie qui épouse vos secrets</span>
-                </a>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo-link">
+                <span class="logo">Mon Intime</span>
+                <span class="sr-only">La lingerie qui épouse vos secrets</span>
+            </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+            <button class="hamburger-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+                <img src="../assets/icons/menu.svg" alt="Menu" width="30" height="30" class="icon-burger">
+            </button>
 
-                <div class="collapse navbar-collapse" id="navbarNav">
-
-                    <ul class="navbar-nav ms-auto">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="../index.html">Accueil</a>
-                        </li>
-
-
-                        <li class="nav-item dropdown">
-
-                            <a class="nav-link dropdown-toggle" href="#"
-                                data-bs-toggle="dropdown">Produits</a>
-
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="nos-produits.html#strings-caleçons">Caleçons</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="nos-produits.html#soutiens">Soutiens</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-
-                                <li><a class="dropdown-item" href="nos-produits.html#nuisettes">Nuisettes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="nos-produits.html#accessoires">Accessoires</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item"><a class="nav-link" href="./pages/a-propos.html">À Propos</a></li>
-                        <li class="nav-item"><a class="nav-link" aria-current="page" href="./pages/contactez-nous.html">Contacts</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                    
+                    <li class="has-dropdown">
+                        <a href="nos-produits.html" class="nav-link dropdown-trigger">Produits ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="nos-produits.html#strings-calecons">Caleçons</a></li>
+                            <li><a href="nos-produits.html#soutiens">Soutiens</a></li>
+                            <li><a href="nos-produits.html#nuisettes">Nuisettes</a></li>
+                            <li><a href="nos-produits.html#accessoires">Accessoires</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="a-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="#" class="nav-link active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-
+    <!-- ================= MAIN ================= -->
     <main>
-        <div class="container py-5 text-center">
-            <h1>Restons en contact</h1>
-            <p class="lead">Nous sommes toujours heureux d'avoir de vos nouvelles. N'hésitez pas à nous écrire.</p>
-        </div>
-
-        <!-- nos coordonnées et formulaire -->
-        <section class="py-5">
+        
+        <!-- EN-TÊTE DE PAGE -->
+        <section class="page-header section-padding text-center">
             <div class="container">
-                <div class="row">
-
-                    <!-- nos coordonnées -->
-                    <div class="col-lg-6 mb-4">
-                        <h3 class="mb-4 titres-contacts">Nos Coordonnées</h3>
-                        <p class="d-flex align-items-start">
-                            <i class="fas fa-location-dot me-3 mt-1 fs-5"></i>
-                            Angré 8è tranche, Abidjan, Côte d'Ivoire
-                        </p>
-                        <p class="d-flex align-items-start">
-                            <i class="fab fa-whatsapp me-3 mt-1 fs-5"></i>
-                            +225 01 02 03 04 05
-                        </p>
-                        <p class="d-flex align-items-start">
-                            <i class="fas fa-envelope me-3 mt-1 fs-5"></i>
-                            contact@monintime.com
-                        </p>
-                    </div>
-                    
-                    <!-- formulaire-->
-                    <div class="col-lg-6 mb-5 mb-lg-0">
-                        <h3 class="mb-4 titres-contacts">Envoyez-nous un message</h3>
-                        <form>
-                            <div class="row">
-                                <div class="col-md-6">
-                                    <div class="mb-3">
-                                        <label for="name" class="form-label">Votre Nom</label>
-                                        <input type="text" class="form-control" id="name" placeholder="exemple:christ">
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="mb-3">
-                                        <label for="email" class="form-label">Votre Email</label>
-                                        <input type="email" class="form-control" id="email" required>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label for="subject" class="form-label">Sujet</label>
-                                <input type="text" class="form-control" id="subject" required>
-                            </div>
-
-                            <div class="mb-3">
-                                <label for="message" class="form-label">Votre Message</label>
-                                <textarea class="form-control" id="message" rows="5" required></textarea>
-                            </div>
-
-                            <button type="submit" class="btn bouton bouton-inverse">Envoyer le message</button>
-                        </form>
-                    </div>
-
-                </div>
+                <h1 class="page-title">Contactez-nous</h1>
+                <p class="page-desc">
+                    Une question sur une taille ? Un conseil pour choisir la parure idéale ? Notre équipe est là pour vous accompagner.
+                </p>
             </div>
         </section>
 
-        <section class="py-5">
-            <div class="container text-center">
-                <h2 class="mb-4 titres-contacts">Où nous trouver ?</h2>
-                <div class="ratio ratio-16x9 shadow">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.1120493349413!2d-3.9762176268905742!3d5.399895635203587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc193999a57f543%3A0x1e653088e41a14dd!2zQW5ncsOpIDjDqG1lIHRyYW5jaGU!5e0!3m2!1sfr!2sci!4v1757015300671!5m2!1sfr!2sci" width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
+        <!-- SECTION CONTACT -->
+        <section class="contact-section section-padding">
+            <div class="container contact-grid">
+                
+                <!-- Informations de contact -->
+                <div class="contact-info-block">
+                    <h2>Restons en contact</h2>
+                    <p style="margin-bottom: 2rem; color: #555;">N'hésitez pas à nous joindre directement via WhatsApp pour une réponse plus rapide concernant vos commandes.</p>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <img src="../assets/icons/whatsapp.svg" alt="WhatsApp" width="24" height="24">
+                        </div>
+                        <div class="info-text">
+                            <h3>WhatsApp / Téléphone</h3>
+                            <a href="https://wa.me/2250778544813" target="_blank" rel="noopener noreferrer">+225 07 78 54 48 13</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <img src="../assets/icons/email.svg" alt="Email" width="24" height="24">
+                        </div>
+                        <div class="info-text">
+                            <h3>Email</h3>
+                            <a href="mailto:contactmonintime@gmail.com">contactmonintime@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <img src="../assets/icons/localisation.svg" alt="Adresse" width="24" height="24">
+                        </div>
+                        <div class="info-text">
+                            <h3>Adresse</h3>
+                            <p>Abidjan, Côte d'Ivoire<br>(Livraison partout à Abidjan)</p>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Formulaire de contact -->
+                <div class="contact-form-block">
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="nom">Nom complet <span class="required">*</span></label>
+                            <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Adresse email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="votre.email@exemple.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="sujet">Sujet</label>
+                            <input type="text" id="sujet" name="sujet" placeholder="Ex: Information sur une taille">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">Envoyer le message</button>
+                    </form>
+                </div>
+
             </div>
         </section>
 
     </main>
 
-    <!-- FOOTER -->
-    <footer class="pieds-de-page  py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Nous suivre</h5>
-                    <a href="#" class=" me-3"><i class="fab fa-facebook-f fa-2x"></i></a>
-                    <a href="#" class=" me-3"><i class="fab fa-instagram fa-2x"></i></a>
-                    <a href="#"><i class="fab fa-tiktok fa-2x"></i></a>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <h5 class="titre-footer">Service client</h5>
-                    <ul class="list-unstyled sections-footer">
-                        <li><a href="./pages/contactez-nous.html" class="">Contactez nous</a></li>
-                        <li><a href="notre-politique.html" class="">Politique de retour et remboursement</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4 mb-4 sections-footer">
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-location-dot me-2 mt-1"></i>
-                        Abidjan, Côte d'Ivoire
-                    </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fab fa-whatsapp me-2 mt-1"></i>
-                        <a href="https://wa.me/+2250778544813">+225 0778 544813</a>
-                    </p>
-                    <p class="d-flex align-items-start">
-                        <i class="fas fa-envelope me-2 mt-1"></i>
-                        <a href="mailto:bossechrist69@gmail.com">contactmonintime@gmail.com</a>
-                    </p>
+    <!-- ================= FOOTER ================= -->
+    <footer class="pieds-de-page">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3 class="titre-footer">Nous suivre</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/bosse.chris.69?locale=fr_FR" target="_blank" aria-label="Facebook">
+                        <img src="../assets/icons/facebook.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.instagram.com/bosschrist69?igsh=MWQ0c21xc2M5ajF0NA==" target="_blank" aria-label="Instagram">
+                        <img src="../assets/icons/instagram.svg" alt="" width="30" height="30">
+                    </a>
+                    <a href="https://www.tiktok.com/@lilidia13?_t=ZM-8zTeRI6Tnx0&_r=1" target="_blank" aria-label="TikTok">
+                        <img src="../assets/icons/tiktok.svg" alt="" width="30" height="30">
+                    </a>
                 </div>
             </div>
-            <hr class="text-white-50">
-            <div class="row">
-                <div class="col text-center">
-                    <p class="small">&copy; 2025 Mon Intime. Tous droits réservés.</p>
+            
+            <div class="footer-section">
+                <h3 class="titre-footer">Service client</h3>
+                <ul class="footer-links">
+                    <li><a href="#" class="active">Contactez nous</a></li>
+                    <li><a href="notre-politique.html">Politique de retour et remboursement</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 class="titre-footer">Contact</h3>
+                <div class="contact-info">
+                    <p>
+                        <img src="../assets/icons/localisation.svg" alt="" width="20" height="20">
+                        <span>Abidjan, Côte d'Ivoire</span>
+                    </p>
+                    <p>
+                        <img src="../assets/icons/whatsapp.svg" alt="" width="20" height="20">
+                        <a href="https://wa.me/2250778544813" target="_blank">+225 0778 544813</a>
+                    </p>
+                    <p>
+                        <img src="../assets/icons/email.svg" alt="" width="20" height="20">
+                        <a href="mailto:contactmonintime@gmail.com">contactmonintime@gmail.com</a>
+                    </p>
                 </div>
             </div>
         </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mon Intime. Tous droits réservés.</p>
+        </div>
     </footer>
 
-
-    <script src="../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-
 </body>
-
 </html>
